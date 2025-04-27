@@ -338,8 +338,6 @@ By using this software, you acknowledge that you have read, understood, and agre
 
 ### If you think this project is useful, please give us a star🌟, it will help us a lot.
 
-### Discord channel: https://discord.gg/hFhQeBCqWX
-
 ### It is a work in progress, if you have any suggestions or any problems, please let us know!
 
 ### **_Stay tuned for the updates.🤖_**
